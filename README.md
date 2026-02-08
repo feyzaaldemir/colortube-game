@@ -1,32 +1,41 @@
-# ColorTubeGame
+# ColorTubeGame (Color Sorting Puzzle Game)
 
-A [libGDX](https://libgdx.com/) project generated with [gdx-liftoff](https://github.com/libgdx/gdx-liftoff).
+ColorTubeGame is a color sorting puzzle game developed using LibGDX.  
+The main goal of the game is to move colored balls between tubes and group the same colors together by following simple but strict rules. The game focuses on logical thinking, planning moves ahead, and understanding constraints.
 
-This project was generated with a template including simple application launchers and an `ApplicationAdapter` extension that draws libGDX logo.
+## Game Logic Overview
+- A ball can be moved only if it is on top of a tube
+- A move is allowed only when the destination tube is empty or has the same color on top
+- Each tube has a fixed capacity
+- A level is completed when each tube contains balls of only one color
 
-## Platforms
+These rules are enforced programmatically to prevent invalid moves and ensure consistent gameplay.
 
-- `core`: Main module with the application logic shared by all platforms.
-- `android`: Android mobile platform. Needs Android SDK.
+## Features
+- Color sorting puzzle mechanics
+- Level-based progression system
+- Rule-based move validation
+- Smooth ball and tube animations
+- Clean and maintainable code structure
+- Android and desktop platform support
 
-## Gradle
+## Technologies
+- Java
+- LibGDX
+- Gradle
 
-This project uses [Gradle](https://gradle.org/) to manage dependencies.
-The Gradle wrapper was included, so you can run Gradle tasks using `gradlew.bat` or `./gradlew` commands.
-Useful Gradle tasks and flags:
+## Project Structure
+- `core`: Contains the main game logic, rule validation, and rendering shared across platforms
+- `android`: Android-specific launcher and configurations
 
-- `--continue`: when using this flag, errors will not stop the tasks from running.
-- `--daemon`: thanks to this flag, Gradle daemon will be used to run chosen tasks.
-- `--offline`: when using this flag, cached dependency archives will be used.
-- `--refresh-dependencies`: this flag forces validation of all dependencies. Useful for snapshot versions.
-- `android:lint`: performs Android project validation.
-- `build`: builds sources and archives of every project.
-- `cleanEclipse`: removes Eclipse project data.
-- `cleanIdea`: removes IntelliJ project data.
-- `clean`: removes `build` folders, which store compiled classes and built archives.
-- `eclipse`: generates Eclipse project data.
-- `idea`: generates IntelliJ project data.
-- `test`: runs unit tests (if any).
+## How to Run
+- Open the project with IntelliJ IDEA or Android Studio
+- Let Gradle sync the dependencies
+- Run the desktop or Android module
 
-Note that most tasks that are not specific to a single project can be run with `name:` prefix, where the `name` should be replaced with the ID of a specific project.
-For example, `core:clean` removes `build` folder only from the `core` project.
+## Notes
+This project was developed with a focus on clarity, modularity, and readable game logic rather than visual complexity.
+
+## Play the Game
+You can play the game via itch.io:
+https://feyzaaldemir.itch.io/colortube
